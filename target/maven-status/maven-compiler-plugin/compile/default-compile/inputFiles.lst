@@ -1,0 +1,14 @@
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\controller\SolicitudController.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\model\Solicitud.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\dto\SolicitudRequestDto.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\controller\GlobalExceptionHandler.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\service\SolicitudService.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\service\exception\EntityNotFoundException.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\service\exception\SolicitudNoEncontradaException.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\dto\SolicitudResponseDto.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\dto\TecnicoDto.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\SoporteApiApplication.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\dto\ClienteDto.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\service\SolicitudServiceImpl.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\model\Tecnico.java
+C:\Users\ZoOmb\OneDrive\Escritorio\Desarrollo de Componentes\src\main\java\com\example\soporteapi\model\Cliente.java

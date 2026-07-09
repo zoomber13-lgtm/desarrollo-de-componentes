@@ -1,0 +1,13 @@
+com\example\soporteapi\model\Solicitud.class
+com\example\soporteapi\service\SolicitudService.class
+com\example\soporteapi\dto\TecnicoDto.class
+com\example\soporteapi\model\Cliente.class
+com\example\soporteapi\model\Tecnico.class
+com\example\soporteapi\dto\SolicitudRequestDto.class
+com\example\soporteapi\SoporteApiApplication.class
+com\example\soporteapi\controller\GlobalExceptionHandler.class
+com\example\soporteapi\controller\SolicitudController.class
+com\example\soporteapi\dto\ClienteDto.class
+com\example\soporteapi\dto\SolicitudResponseDto.class
+com\example\soporteapi\service\exception\SolicitudNoEncontradaException.class
+com\example\soporteapi\service\SolicitudServiceImpl.class

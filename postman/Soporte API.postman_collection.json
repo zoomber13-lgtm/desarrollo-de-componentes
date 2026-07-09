@@ -1,0 +1,96 @@
+{
+  "info": {
+    "name": "Soporte API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar solicitudes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes"]
+        }
+      }
+    },
+    {
+      "name": "Crear solicitud",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Falla de conexión\",\n  \"descripcion\": \"No se puede acceder al servidor de producción\",\n  \"estado\": \"ABIERTA\",\n  \"prioridad\": \"ALTA\",\n  \"cliente\": {\n    \"nombre\": \"Ana Torres\",\n    \"email\": \"ana@empresa.com\"\n  },\n  \"tecnico\": {\n    \"nombre\": \"Luis Pérez\",\n    \"especialidad\": \"Infraestructura\"\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes"]
+        }
+      }
+    },
+    {
+      "name": "Obtener solicitud por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes", "1"]
+        }
+      }
+    },
+    {
+      "name": "Actualizar solicitud",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Falla de conexión corregida\",\n  \"descripcion\": \"Se resolvió el problema de acceso al servidor\",\n  \"estado\": \"EN PROCESO\",\n  \"prioridad\": \"MEDIA\",\n  \"cliente\": {\n    \"nombre\": \"Ana Torres\",\n    \"email\": \"ana@empresa.com\"\n  },\n  \"tecnico\": {\n    \"nombre\": \"Luis Pérez\",\n    \"especialidad\": \"Infraestructura\"\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes", "1"]
+        }
+      }
+    },
+    {
+      "name": "Eliminar solicitud",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes", "1"]
+        }
+      }
+    }
+  ]
+}
